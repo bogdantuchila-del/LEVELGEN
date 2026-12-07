@@ -1,0 +1,42 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "bogdan.levelgen",
+	"name": "Level Generator",
+	"version": "v1.0.0",
+	"developer": "bogdan",
+	"description": "Generates gameplay and decor in the editor with one button.",
+	"settings": {
+		"segments": {
+			"type": "int",
+			"name": "Segments",
+			"default": 8,
+			"min": 2,
+			"max": 30
+		},
+		"difficulty": {
+			"type": "int",
+			"name": "Difficulty",
+			"default": 2,
+			"min": 1,
+			"max": 5
+		},
+		"decor": {
+			"type": "bool",
+			"name": "Auto decor",
+			"default": true
+		},
+		"seed": {
+			"type": "int",
+			"name": "Seed",
+			"default": 0,
+			"min": 0,
+			"max": 999999
+		}
+	}
+}
